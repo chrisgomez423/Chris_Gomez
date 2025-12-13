@@ -1,5 +1,3 @@
-# Chris_Gomez
-About Me
 Hey, I’m Chris — builder, breaker, and optimizer.
 I create cross-platform apps and offensive-security tools that blend clean engineering with hacker creativity.
 
